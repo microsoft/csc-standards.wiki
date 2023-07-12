@@ -5,4 +5,4 @@
 
 [Welcome to the CSCP Team Standards Page]: https://github.com/microsoft/cscp-standards/wiki
 [Index]: https://github.com/microsoft/cscp-standards/wiki/Index
-[Product Management]: (Product-Management)
+[Product Management]: Product-Management
