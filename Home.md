@@ -6,7 +6,7 @@ Imagine a rowing team that has just been assembled.  While each team member has 
 
 The standards by which our team collaborate are summarized in the following pages:
 
-[Product Management](https://github.com/microsoft/cscp-standards/wiki/docs/productmanagement)
+[Product Management](https://github.com/microsoft/cscp-standards/wiki/docs/Product-Management)
 
 [Releases](https://github.com/microsoft/cscp-standards/wiki/docs/releases)
 
