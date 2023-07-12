@@ -12,6 +12,6 @@ The standards by which our team collaborate are summarized in the following page
 
 [Branching](https://github.com/microsoft/cscp-standards/wiki/Branching)
 
-[Pull Requests](https://github.com/microsoft/cscp-standards/wiki/docs/Pull-Requests)
+[Pull Requests](https://github.com/microsoft/cscp-standards/wiki/Pull-Requests)
 
-[Observability](https://github.com/microsoft/cscp-standards/wiki/docs/Observability)
+[Observability](https://github.com/microsoft/cscp-standards/wiki/Observability)
