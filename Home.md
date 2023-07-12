@@ -10,7 +10,7 @@ The standards by which our team collaborate are summarized in the following page
 
 [Releases](https://github.com/microsoft/cscp-standards/wiki/docs/Releases)
 
-[Branching](https://github.com/microsoft/cscp-standards/wiki/docs/Branching)
+[Branching](https://github.com/microsoft/cscp-standards/wiki/Branching)
 
 [Pull Requests](https://github.com/microsoft/cscp-standards/wiki/docs/Pull-Requests)
 
