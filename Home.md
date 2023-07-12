@@ -8,10 +8,10 @@ The standards by which our team collaborate are summarized in the following page
 
 [Product Management](Product-Management)
 
-[Releases](Releases.md)
+[Releases](Releases)
 
 [Branching](Branching)
 
-[Pull Requests](Pull-Requests.md)
+[Pull Requests](Pull-Requests)
 
-[Observability](Observability.md)
+[Observability](Observability)
