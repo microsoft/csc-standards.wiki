@@ -6,11 +6,12 @@ Imagine a rowing team that has just been assembled.  While each team member has 
 
 The standards by which our team collaborate are summarized in the following pages:
 
-[Product Management](https://github.com/microsoft/cscp-standards/wiki/docs/productmanagement.md)
-[Releases](https://github.com/microsoft/cscp-standards/wiki/docs/releases.md)
+[Product Management](https://github.com/microsoft/cscp-standards/wiki/docs/productmanagement)
 
-[Branching](https://github.com/microsoft/cscp-standards/wiki/docs/branching.md)
+[Releases](https://github.com/microsoft/cscp-standards/wiki/docs/releases)
 
-[Pull Requests](https://github.com/microsoft/cscp-standards/wiki/docs/pullrequests.md)
+[Branching](https://github.com/microsoft/cscp-standards/wiki/docs/branching)
 
-[Observability](https://github.com/microsoft/cscp-standards/wiki/docs/observability.md)
+[Pull Requests](https://github.com/microsoft/cscp-standards/wiki/docs/pullrequests)
+
+[Observability](https://github.com/microsoft/cscp-standards/wiki/docs/observability)
