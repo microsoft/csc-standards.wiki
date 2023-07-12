@@ -1,5 +1,3 @@
-# Pull Requests
-
 Updates to Main are only allowed by Pull Requests.
 Pull Requests must be reviewed and approved by the Tech Lead and one other peer.
 Resolve merge conflicts before creating Pull Requests.
