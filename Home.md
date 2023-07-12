@@ -8,10 +8,10 @@ The standards by which our team collaborate are summarized in the following page
 
 [Product Management](https://github.com/microsoft/cscp-standards/wiki/docs/Product-Management)
 
-[Releases](https://github.com/microsoft/cscp-standards/wiki/docs/releases)
+[Releases](https://github.com/microsoft/cscp-standards/wiki/docs/Releases)
 
-[Branching](https://github.com/microsoft/cscp-standards/wiki/docs/branching)
+[Branching](https://github.com/microsoft/cscp-standards/wiki/docs/Branching)
 
-[Pull Requests](https://github.com/microsoft/cscp-standards/wiki/docs/pullrequests)
+[Pull Requests](https://github.com/microsoft/cscp-standards/wiki/docs/Pull-Requests)
 
-[Observability](https://github.com/microsoft/cscp-standards/wiki/docs/observability)
+[Observability](https://github.com/microsoft/cscp-standards/wiki/docs/Observability)
