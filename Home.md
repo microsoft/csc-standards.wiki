@@ -14,6 +14,4 @@ The standards by which our team collaborate are summarized in the following page
 
 [Pull Requests](Pull-Requests)
 
-[Observability](Observability)
-
-[Telemetry](Telemetry)
+[Observability & Telemetry](Observability)
