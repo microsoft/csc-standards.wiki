@@ -7,18 +7,18 @@ This page documents the guidelines for opening and reviewing pull requests.  Fol
 
 Before submitting a Pull Request for review, have you done the following:
 
-- [ ] only made changes necessary to complete the associated work item
-- [ ] avoid unplanned changes to refactor code or remove technical debt
-- [ ] update unit tests as needed and NEVER skip unit tests
-- [ ] create a draft PR in advance and give reviewers a heads-up
-- [ ] address all comments and/or suggests in the PR
-- [ ] post a message to the Teams chat that your PR has been posted for review
-- [ ] resolve all merge conflicts before creating PR
-- [ ] create a description that describes the changes and note the nature of the update (ie bug fix, new feature, refactor, etc) to help with priortization.
+- [ ] Only made changes necessary to complete the associated work item
+- [ ] Avoid unplanned changes to refactor code or remove technical debt
+- [ ] Update unit tests as needed and NEVER skip unit tests
+- [ ] Create a draft PR in advance and give reviewers a heads-up
+- [ ] Address all comments and/or suggests in the PR
+- [ ] Post a message to the Teams chat that your PR has been posted for review
+- [ ] Resolve all merge conflicts before creating PR
+- [ ] Create a description that describes the changes and note the nature of the update (ie bug fix, new feature, refactor, etc) to help with prioritization.
 
 
 After submitting a Pull Request do the following:
 
-- [ ] post a message to the Teams chat that your PR has been posted for review
-- [ ] address all comments and/or suggests in the PR
-- [ ] closely monitor the status of your PR to avoid delays.  It is the developer's responsibility to ensure the PR is processed in a timely manner.  Contact reviewers and escalate if necessary to get attention.
+- [ ] Post a message to the Teams chat that your PR has been posted for review
+- [ ] Address all comments and/or suggests in the PR
+- [ ] Closely monitor the status of your PR to avoid delays.  It is the developer's responsibility to ensure the PR is processed in a timely manner.  Contact reviewers and escalate if necessary to get attention.
